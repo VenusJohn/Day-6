@@ -1,0 +1,17 @@
+import java.util.LinkedList;
+import java.util.List;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+LinkedList<String> stu=new LinkedList<>();
+stu.add("VIDHYA VARSINI A");
+stu.add("VIDUL S");
+stu.add("VISHNU KARTHIKEYAN G");
+stu.add("VISITHRA R");
+stu.add("RAHUL D L");
+System.out.println("All List: " +stu);
+}
+}
